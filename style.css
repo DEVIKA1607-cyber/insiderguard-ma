@@ -1,0 +1,177 @@
+
+/* InsiderGuard AI - Professional Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.stApp {
+    background-color: #0b1120;
+    color: #e2e8f0;
+    font-family: 'Inter', sans-serif;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #111c30;
+    border-right: 1px solid #24344d;
+}
+
+h1, h2, h3 {
+    color: #f1f5f9 !important;
+    font-weight: 700 !important;
+}
+
+.stMetric {
+    background-color: #142238;
+    border: 1px solid #263b59;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.stButton button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.stButton button:hover {
+    background-color: #1d4ed8;
+    color: white;
+    border: none;
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #263b59;
+    border-radius: 10px;
+}
+
+.stAlert {
+    border-radius: 10px;
+}
+
+/* =====================================
+   SIDEBAR - COMPLETE TEXT VISIBILITY
+   ===================================== */
+
+/* All sidebar text */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] span {
+    color: #CBD5E1 !important;
+    opacity: 1 !important;
+    font-weight: 500 !important;
+}
+
+/* Navigation heading */
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+/* Radio button navigation options */
+[data-testid="stSidebar"] [data-testid="stRadio"] div[role="radiogroup"] label,
+[data-testid="stSidebar"] [data-testid="stRadio"] div[role="radiogroup"] label p {
+    color: #E2E8F0 !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    opacity: 1 !important;
+}
+
+/* Navigation hover */
+[data-testid="stSidebar"] [data-testid="stRadio"] div[role="radiogroup"] label:hover p {
+    color: #60A5FA !important;
+}
+
+/* Sidebar captions and supporting sentences */
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: #CBD5E1 !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    opacity: 1 !important;
+}
+
+/* =====================================
+   MODEL EVALUATION - PERFORMANCE METRICS
+   ===================================== */
+
+/* Performance metric cards */
+[data-testid="stMetric"] {
+    background-color: #1B304B !important;
+    border: 1px solid #3B82F6 !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    min-height: 115px !important;
+}
+
+/* Accuracy, Precision, Recall, F1 Score labels */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p,
+[data-testid="stMetricLabel"] label {
+    color: #E2E8F0 !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+}
+
+/* Metric numerical values */
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] div {
+    color: #FFFFFF !important;
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    opacity: 1 !important;
+}
+
+/* Metric delta and supporting text */
+[data-testid="stMetricDelta"] {
+    color: #93C5FD !important;
+    opacity: 1 !important;
+}
+
+/* =====================================
+   CSV FILE UPLOADER - TEXT VISIBILITY
+   ===================================== */
+
+/* Employee CSV upload instruction */
+[data-testid="stFileUploader"] > label,
+[data-testid="stFileUploader"] > label p {
+    color: #F1F5F9 !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+}
+
+/* Upload area supporting text */
+[data-testid="stFileUploader"] section,
+[data-testid="stFileUploader"] section span,
+[data-testid="stFileUploader"] section small {
+    color: #CBD5E1 !important;
+    opacity: 1 !important;
+}
+
+/* =====================================
+   CSV UPLOAD BOX - TEXT COLOR FIX
+   ===================================== */
+
+/* Upload button text */
+[data-testid="stFileUploaderDropzone"] button,
+[data-testid="stFileUploaderDropzone"] button * {
+    color: #0B1120 !important;
+    opacity: 1 !important;
+}
+
+/* 200 MB per file • CSV text */
+[data-testid="stFileUploaderDropzoneInstructions"],
+[data-testid="stFileUploaderDropzoneInstructions"] *,
+[data-testid="stFileUploaderDropzone"] small,
+[data-testid="stFileUploaderDropzone"] span {
+    color: #0B1120 !important;
+    opacity: 1 !important;
+}
+
+/* Upload icon */
+[data-testid="stFileUploaderDropzone"] svg {
+    color: #0B1120 !important;
+    stroke: #0B1120 !important;
+}

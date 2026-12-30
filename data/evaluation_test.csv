@@ -1,0 +1,12 @@
+
+user_id,login_time,files_accessed,downloads,usb_connected,actual_status
+TEST001,09:00,5,2,0,Normal
+TEST002,10:00,8,3,0,Normal
+TEST003,09:30,6,2,0,Normal
+TEST004,11:00,10,4,0,Normal
+TEST005,10:30,7,3,0,Normal
+TEST006,23:30,80,50,1,Suspicious
+TEST007,22:45,60,30,1,Suspicious
+TEST008,23:00,90,45,1,Suspicious
+TEST009,00:30,75,40,1,Suspicious
+TEST010,22:00,55,25,1,Suspicious
